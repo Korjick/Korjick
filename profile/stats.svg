@@ -8,8 +8,8 @@
         role="img"
         aria-labelledby="descId"
       >
-        <title id="titleId">Fakhrutdinov Bulat&#39;s GitHub Stats, Rank: C+</title>
-        <desc id="descId">Total Stars Earned: 7, Total Commits  (last year) : 127, Total PRs: 16, Total Issues: 2, Contributed to (last year): 1</desc>
+        <title id="titleId">Bulat Fakhrutdinov&#39;s GitHub Stats, Rank: C+</title>
+        <desc id="descId">Total Stars Earned: 7, Total Commits  (last year) : 129, Total PRs: 16, Total Issues: 2, Contributed to (last year): 1</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 204.50579415545192;
+        stroke-dashoffset: 204.34291059423845;
       }
     }
   
@@ -133,7 +133,7 @@
         y="0"
         class="header"
         data-testid="header"
-      >Fakhrutdinov Bulat&#39;s GitHub Stats</text>
+      >Bulat Fakhrutdinov&#39;s GitHub Stats</text>
     </g>
       </g>
     
@@ -184,7 +184,7 @@
         x="224.01"
         y="12.5"
         data-testid="commits"
-      >127</text>
+      >129</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
