@@ -40,8 +40,12 @@
 <td valign="top" width="50%">
     <div align="center" >
         <img src="https://rishavanand.github.io/static/images/greetings.gif" align="center" width="300" />
-        <p style="font-size: large">I'm Bulat, a Middle Unity/Backend developer 👨‍💻</p>
-        <p style="font-size: medium">5+ year coding experience</p>
+        <p style="font-size: large">I'm Bulat, a Backend & AI Engineer</p>
+        <br />
+        <p style="font-size: medium">I'm a software engineer and architect with 5+ years of experience, on a path from game and AR development through backend engineering to systems powered by large language models. Today I specialize in LLM systems and agentic RAG, distributed backend architecture and immersive XR applications.</p>
+        <br />
+        <p style="font-size: medium">M.Sc. in Computational Modeling and Simulation (TU Dresden), B.Sc. in Software Engineering.</p>
+        <br />
         <a href="https://www.python.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/python-original.svg" alt="Python" height="50" /></a>  
         <a href="https://github.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" alt="Git" height="50" /></a>  
         <a href="https://www.mongodb.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mongodb-original-wordmark.svg" alt="MongoDB" height="50" /></a>  
@@ -60,7 +64,16 @@
         <a href="https://kubernetes.io/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/kubernetes-icon.svg" alt="Kubernetes" height="50" /></a>  
         <a href="https://flask.palletsprojects.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/flask.png" alt="Flask" height="50" /></a>  
         <a href="https://grafana.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/grafana.png" alt="Grafana" height="50" /></a>
-        <a href="https://grafana.com/" target="_blank"><img style="margin: 10px" src="https://github.com/homarr-labs/dashboard-icons/blob/main/svg/fastapi.svg" alt="FastAPI" height="50" /></a> 
+        <a href="https://fastapi.tiangolo.com/" target="_blank"><img style="margin: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" alt="FastAPI" height="50" /></a>
+        <a href="https://www.langchain.com/langgraph" target="_blank"><img style="margin: 10px" src="https://cdn.simpleicons.org/langgraph" alt="LangGraph" height="50" /></a>
+        <a href="https://qdrant.tech/" target="_blank"><img style="margin: 10px" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/qdrant.svg" alt="Qdrant" height="50" /></a>
+        <a href="https://neo4j.com/" target="_blank"><img style="margin: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/neo4j/neo4j-original.svg" alt="Neo4j" height="50" /></a>
+        <a href="https://pytorch.org/" target="_blank"><img style="margin: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" alt="PyTorch" height="50" /></a>
+        <a href="https://huggingface.co/" target="_blank"><img style="margin: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/huggingface/huggingface-original.svg" alt="Hugging Face" height="50" /></a>
+        <a href="https://onnx.ai/" target="_blank"><img style="margin: 10px" src="https://cdn.simpleicons.org/onnx" alt="ONNX" height="50" /></a>
+        <a href="https://www.typescriptlang.org/" target="_blank"><img style="margin: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript" height="50" /></a>
+        <a href="https://about.gitlab.com/" target="_blank"><img style="margin: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gitlab/gitlab-original.svg" alt="GitLab CI" height="50" /></a>
+        <a href="https://prometheus.io/" target="_blank"><img style="margin: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/prometheus/prometheus-original.svg" alt="Prometheus" height="50" /></a>
         <h3>Contact me</h3>
         <a href="https://t.me/korjick" target="_blank">
             <img src="https://img.shields.io/badge/Telegram-black?style=for-the-badge&logo=telegram"/>
